@@ -1,5 +1,3 @@
-Welcome to the Rent-A-BnB wiki!
-```js
 store = {
   session: {},
   spots: {
@@ -51,7 +49,4 @@ store = {
       optionalOrderedList: [],
     },
   }
-    },
-  },
-};
-```
+}
